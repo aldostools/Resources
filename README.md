@@ -49,6 +49,7 @@
 * [Artemis PS3](https://store.brewology.com/ahomebrew.php?brewid=291) - Cheat database & engine for PS3 games
 * [Movian](https://store.brewology.com/ahomebrew.php?brewid=196) - Media Player / File Manager
 * [PKGi](https://store.brewology.com/ahomebrew.php?brewid=320) - Online Content Manager
+* [PKG Manager](https://github.com/HunterBowTen/ps3-pkg-manager/releases/latest) - Homebrew browser, update checker & package downloader
 * [ezRemote Client](https://store.brewology.com/ahomebrew.php?brewid=332) - File Manager with FTP / SMB / NFS / WebDAV / HTTP protocols
 * [PS3xPAD](https://www.psx-place.com/resources/ps3xpad.22/) - USB & Wireless Controller plugin
 * [PS3 rap.bin pack](https://github.com/PS3-Pro/License-Files) - Over 31K rap licenses in a single file
