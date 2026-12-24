@@ -12156,6 +12156,7 @@ SSNE15151 RetroArch: TurboGrafx CD (aka TurboDuo)
 SSNE55555 RetroArch: TurboGrafx16
 RXULT0083 RetroArch: Ultimate FreeDoom [Doom]
 SSNE99999 RetroArch: Wonderswan
+RRSX00001 RetroRSX
 NPUB31863 Revenant Saga
 NPEA00146 Revenge of the Wounded Dragons
 NPUA30016 Revenge of the Wounded Dragons
