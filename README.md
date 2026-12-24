@@ -19,6 +19,7 @@
   
 ### Additional resources for webMAN MOD
 🎮 [RetroArch CE](https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg) [ [SRC](https://github.com/crystalct/RetroArch_PSX_CE) ]<br>
+🎮 [RetroRSX](https://github.com/HunterBowTen/retroarch-ps3/releases/latest) [ [SRC](https://github.com/HunterBowTen/retroarch-ps3) ]<br>
 🚀 [Launchers](https://github.com/aldostools/Resources/releases/tag/Launchers) & [Addons](https://github.com/aldostools/Resources/releases/tag/Addons)<br>
 🎨 [Themes for webMAN MOD](https://github.com/aldostools/Resources/releases/tag/Themes)<br>
 🎲 [Resources for XMB Randomizer](https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers)<br>
